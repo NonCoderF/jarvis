@@ -1,0 +1,27 @@
+{
+  "demo": true,
+  "connection": {
+    "status": "Connected",
+    "adapter": {
+      "name": "ELM327 Bluetooth OBDII",
+      "address": "00:11:22:33:44:55",
+      "transport": "Bluetooth Classic SPP"
+    },
+    "bluetooth": "Connected",
+    "ecuCommunication": "Active"
+  },
+  "vehicle": {
+    "name": "Hyundai Eon"
+  },
+  "telemetry": {
+    "rpm": 1500,
+    "speedKph": 42,
+    "coolantC": 90,
+    "throttlePercent": 18.4,
+    "engineLoadPercent": 31.8,
+    "intakeAirC": 34,
+    "adapterVoltage": 13.8,
+    "lastUpdatedMillis": 1766485272037,
+    "isStale": false
+  }
+}

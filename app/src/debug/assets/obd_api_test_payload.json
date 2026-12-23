@@ -1,0 +1,14 @@
+{
+  "device_id": "jarvis-car-01",
+  "vehicle": "Hyundai Eon",
+  "timestamp": "2026-12-23T17:22:00Z",
+  "telemetry": {
+    "rpm": 1850,
+    "speedKph": 350,
+    "coolantC": 45,
+    "throttlePercent": 18.4,
+    "engineLoadPercent": 89.8,
+    "intakeAirC": 34,
+    "adapterVoltage": 13.8
+  }
+}

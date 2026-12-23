@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jarvis.car.Elm327CommandParserTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-23T15:47:14.587Z" hostname="NIZAMUDDIN-LAPT" time="0.055">
+  <properties/>
+  <testcase name="parsesRpm" classname="com.jarvis.car.Elm327CommandParserTest" time="0.039"/>
+  <testcase name="rejectsNoData" classname="com.jarvis.car.Elm327CommandParserTest" time="0.0"/>
+  <testcase name="parsesSpeed" classname="com.jarvis.car.Elm327CommandParserTest" time="0.009"/>
+  <testcase name="parsesCompactRpmFromAts0" classname="com.jarvis.car.Elm327CommandParserTest" time="0.001"/>
+  <testcase name="parsesTemperature" classname="com.jarvis.car.Elm327CommandParserTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
