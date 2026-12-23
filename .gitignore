@@ -1,0 +1,27 @@
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Gradle and build output
+.gradle/
+build/
+*/build/
+
+# Local Android SDK and machine-specific configuration
+local.properties
+
+# Kotlin/Java generated files
+.kotlin/
+*.class
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+**/.codex.gradle.*
+.codex.gradle.kotli
+
+# Captured recordings and temporary files
+*.mp4
+*.log
+
